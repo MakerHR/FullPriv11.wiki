@@ -22,7 +22,7 @@
 * Desativar Sugestões na Tela de Bloqueio:
 "HKCU:\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager" -Name "SubscribedContent-338389Enabled" -Value 0
 
-#Desativar Sugestões do Cortana:
+* Desativar Sugestões do Cortana:
 "HKCU:\Software\Microsoft\Personalization\Settings" -Name "AcceptedPrivacyPolicy" -Value 0
 
 * Desativar o Rastreamento de Atividade:
