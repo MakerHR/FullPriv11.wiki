@@ -13,51 +13,51 @@
 
 ### Registros que são modificados no processo
 
-    #Desativar a Telemetria:
-    "HKLM:\SOFTWARE\Policies\Microsoft\Windows\DataCollection" -Name "AllowTelemetry" -Value 0 
+* Desativar a Telemetria:
+"HKLM:\SOFTWARE\Policies\Microsoft\Windows\DataCollection" -Name "AllowTelemetry" -Value 0 
 
-#Desativar o ID de Publicidade:
+* Desativar o ID de Publicidade:
 "HKCU:\Software\Microsoft\Windows\CurrentVersion\AdvertisingInfo" -Name "Enabled" -Value 0
 
-#Desativar Sugestões na Tela de Bloqueio:
+* Desativar Sugestões na Tela de Bloqueio:
 "HKCU:\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager" -Name "SubscribedContent-338389Enabled" -Value 0
 
 #Desativar Sugestões do Cortana:
 "HKCU:\Software\Microsoft\Personalization\Settings" -Name "AcceptedPrivacyPolicy" -Value 0
 
-#Desativar o Rastreamento de Atividade:
+* Desativar o Rastreamento de Atividade:
 "HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\VolumeCaches\Activity History" -Name "StateFlags0001" -Value 0
 
-#Desativar a Localização:
+* Desativar a Localização:
 "HKCU:\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\location" -Name "Value" -Value "Deny"
 
-#Desativar Diagnóstico de Erros:
+* Desativar Diagnóstico de Erros:
 "HKCU:\Software\Microsoft\Windows\Windows Error Reporting" -Name "Disabled" -Value 1
 
-#Desativar Atualizações Peer-to-Peer (P2P):
+* Desativar Atualizações Peer-to-Peer (P2P):
 "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\DeliveryOptimization\Config" -Name "DODownloadMode" -Value 0
 
-#Desativar a Personalização de Entrada:
+* Desativar a Personalização de Entrada:
 "HKCU:\Software\Microsoft\InputPersonalization" -Name "RestrictImplicitTextCollection" -Value 1
 "HKCU:\Software\Microsoft\InputPersonalization" -Name "RestrictImplicitInkCollection" -Value 1
 
-#Desativar a Sincronização de Configurações:
+* Desativar a Sincronização de Configurações:
 "HKCU:\Software\Microsoft\Windows\CurrentVersion\SettingSync" -Name "SyncSettings" -Value 2
 
-#Desativa histórico de area de transferência
+* Desativa histórico de area de transferência
 "HKCU:\Software\Microsoft\Clipboard" -Name "EnableClipboardHistory" -Value 0 -Type DWord
 
-#Personalização de tinta e digitação
+* Personalização de tinta e digitação
 "HKCU:\Software\Microsoft\InputPersonalization\TrainedDataStore" -Name "HarvestContacts" -Value 0 
 
-#Experiências personalizadas com dados de diagnóstico para usuário atual
+* Experiências personalizadas com dados de diagnóstico para usuário atual
 "HKCU:\Software\Microsoft\Windows\CurrentVersion\Privacy" -Name "TailoredExperiencesWithDiagnosticDataEnabled" -Value 0 
 
-#Melhore o reconhecimento de tinta e digitação
+* Melhore o reconhecimento de tinta e digitação
 "HKCU:\Software\Microsoft\Input\TIPC" -Name "Enabled" -Value 0 
 
-#Online Speech Recognition
+* Online Speech Recognition
 "HKCU:\Software\Microsoft\Speech_OneCore\Settings\OnlineSpeechPrivacy" -Name "HasAccepted" -Value 0 
 
-#Desativar Permitir que o Windows melhore os resultados de inicialização e pesquisa rastreando lançamentos de aplicativos
+* Desativar Permitir que o Windows melhore os resultados de inicialização e pesquisa rastreando lançamentos de aplicativos
 "HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" -Name "Start_TrackProgs" -Value 0 
