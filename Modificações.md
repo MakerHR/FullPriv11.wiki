@@ -14,6 +14,9 @@
 ### Registros que são modificados no processo
 
 `#Desativar a Telemetria:`
+![6714ae9a795aa2bed5464d8b595a34bc](https://github.com/MakerHR/FullPriv11/assets/6971264/91ec7f48-61b2-4307-8d3f-d175724bd148)
+![6714ae9a795aa2bed5464d8b595a34bc](https://github.com/MakerHR/FullPriv11/assets/6971264/05beafa3-1003-4d0a-89ec-323b91afecd7)
+
  `"HKLM:\SOFTWARE\Policies\Microsoft\Windows\DataCollection" -Name "AllowTelemetry" -Value 0 `
 
 `#Desativar o ID de Publicidade:`
